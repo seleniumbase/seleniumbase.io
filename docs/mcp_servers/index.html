@@ -204,8 +204,6 @@
           
             
               
-                
-              
               <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
@@ -666,6 +664,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#quick-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quick Start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#more-info" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        More Info
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-install" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -688,10 +708,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-connect-it-to-claude-desktop" class="md-nav__link">
+  <a href="#3-launching-with-uvx" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Connect it to Claude Desktop
+        3. Launching with uvx
       
     </span>
   </a>
@@ -699,10 +719,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#4-connect-it-to-claude-code" class="md-nav__link">
+  <a href="#4-connect-it-to-claude-desktop" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. Connect it to Claude Code
+        4. Connect it to Claude Desktop
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-connect-it-to-claude-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Connect it to Claude Code
       
     </span>
   </a>
@@ -3571,9 +3602,7 @@
             
             
               
-                
-              
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -3603,6 +3632,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#quick-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quick Start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#more-info" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        More Info
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1-install" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3625,10 +3676,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-connect-it-to-claude-desktop" class="md-nav__link">
+  <a href="#3-launching-with-uvx" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. Connect it to Claude Desktop
+        3. Launching with uvx
       
     </span>
   </a>
@@ -3636,10 +3687,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#4-connect-it-to-claude-code" class="md-nav__link">
+  <a href="#4-connect-it-to-claude-desktop" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. Connect it to Claude Code
+        4. Connect it to Claude Desktop
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-connect-it-to-claude-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Connect it to Claude Code
       
     </span>
   </a>
@@ -3704,13 +3766,21 @@
               <article class="md-content__inner md-typeset">
                 
                   
-  
-
 
 
 
 <h1 id="seleniumbase-mcp"><code>seleniumbase-mcp</code><a class="headerlink" href="#seleniumbase-mcp" title="Permanent link">&para;</a></h1>
-<h3 id="the-seleniumbase-mcp-server-provides-stealthy-browser-automation-over-the-model-context-protocol-for-mcp-clients">The <a href="https://github.com/seleniumbase/SeleniumBase">SeleniumBase</a> MCP server provides stealthy browser automation over the <a href="https://modelcontextprotocol.io">Model Context Protocol</a> for MCP clients.<a class="headerlink" href="#the-seleniumbase-mcp-server-provides-stealthy-browser-automation-over-the-model-context-protocol-for-mcp-clients" title="Permanent link">&para;</a></h3>
+<h2 id="the-seleniumbase-mcp-server-provides-stealthy-browser-automation-over-the-model-context-protocol-for-mcp-clients">The <a href="https://github.com/seleniumbase/SeleniumBase">SeleniumBase</a> MCP server provides stealthy browser automation over the <a href="https://modelcontextprotocol.io">Model Context Protocol</a> for MCP clients.<a class="headerlink" href="#the-seleniumbase-mcp-server-provides-stealthy-browser-automation-over-the-model-context-protocol-for-mcp-clients" title="Permanent link">&para;</a></h2>
+<h2 id="quick-start">Quick Start<a class="headerlink" href="#quick-start" title="Permanent link">&para;</a></h2>
+<p>Launch the MCP server:</p>
+<blockquote>
+<p><code>uvx --from "seleniumbase[mcp]" seleniumbase-mcp</code></p>
+</blockquote>
+<p>Launch the MCP Inspector:</p>
+<blockquote>
+<p><code>npx @modelcontextprotocol/inspector uvx --from "seleniumbase[mcp]" seleniumbase-mcp</code></p>
+</blockquote>
+<h2 id="more-info">More Info<a class="headerlink" href="#more-info" title="Permanent link">&para;</a></h2>
 <p>This server (located in <code>server.py</code>) uses SeleniumBase's <a href="../help_docs/cdp_mode_methods/">Pure CDP Mode</a> (<code>seleniumbase.sb_cdp.Chrome</code>), where the browser is driven entirely over the Chrome DevTools Protocol, and there is no WebDriver in the loop at all, which makes it SeleniumBase's stealthiest mode. CAPTCHA-solving is available through <code>solve_captcha()</code>.</p>
 <p>Other SeleniumBase automation styles (such as <code>Driver()</code> and <code>SB()</code>) have their own MCP servers in <a href="https://github.com/seleniumbase/seleniumbase-mcp">seleniumbase/seleniumbase-mcp</a>.</p>
 <p><code>headless</code> defaults to <code>None</code> in <code>start_browser</code>, which resolves to headless mode on Linux (typical for server/container environments) and headed mode on Windows/macOS. Pass <code>headless=True</code> or <code>headless=False</code> explicitly to override this for any OS; headless mode may be less stealthy.</p>
@@ -3719,14 +3789,14 @@
 <p><strong>If you just want to use the server (simplest — no repo clone needed):</strong></p>
 <div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"seleniumbase[mcp]"</span>
 </code></pre></div>
-<p>This installs <code>seleniumbase</code> from PyPI along with the <code>mcp[cli]</code> extra, and registers a <code>seleniumbase-mcp</code> console-script command. Your MCP client config can be as simple as <code>{"command": "seleniumbase-mcp"}</code> (see Step 3's Option A).</p>
+<p>This installs <code>seleniumbase</code> from PyPI along with the <code>mcp[cli]</code> extra, and registers a <code>seleniumbase-mcp</code> console-script command. Your MCP client config can be as simple as <code>{"command": "seleniumbase-mcp"}</code> (see Step 4's Option A).</p>
 <p><strong>If you're working from a <code>git clone</code> of this repo (instead of a PyPI install):</strong></p>
 <p>(Requires <a href="https://docs.astral.sh/uv/getting-started/installation/">uv</a>)</p>
 <p>This folder lives inside the SeleniumBase repo, so if you've already cloned SeleniumBase, just <code>cd</code> into this folder and sync:</p>
 <div class="highlight"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>mcp_servers
 uv<span class="w"> </span>sync
 </code></pre></div>
-<p><code>uv sync</code> reads <code>pyproject.toml</code>, creates a <code>.venv/</code> in this folder, and installs <code>mcp[cli]</code> plus <code>seleniumbase</code>, which is resolved from the local SeleniumBase checkout one directory up (in editable mode, via <code>[tool.uv.sources]</code> in <code>pyproject.toml</code>), not from PyPI. It also installs this project itself, which registers a <code>seleniumbase-mcp</code> console-script command via <code>[project.scripts]</code>, pointing at <code>server.py</code>'s <code>main()</code> function (<code>mcp.run(transport="stdio")</code>). That's what lets <code>uv run seleniumbase-mcp</code> work as the MCP client command in steps 3 and 4 below.</p>
+<p><code>uv sync</code> reads <code>pyproject.toml</code>, creates a <code>.venv/</code> in this folder, and installs <code>mcp[cli]</code> plus <code>seleniumbase</code>, which is resolved from the local SeleniumBase checkout one directory up (in editable mode, via <code>[tool.uv.sources]</code> in <code>pyproject.toml</code>), not from PyPI. It also installs this project itself, which registers a <code>seleniumbase-mcp</code> console-script command via <code>[project.scripts]</code>, pointing at <code>server.py</code>'s <code>main()</code> function (<code>mcp.run(transport="stdio")</code>). That's what lets <code>uv run seleniumbase-mcp</code> work as the MCP client command in steps 4 and 5 below.</p>
 <p>Pure CDP Mode doesn't use WebDriver, so no <code>chromedriver</code> download is needed... just a working Chrome/Chromium install.</p>
 <p>If you don't want to use <code>uv</code>, you can use a standard Python virtual environment instead: <code>python3 -m venv venv &amp;&amp; pip install -r requirements.txt</code>, which installs the local SeleniumBase checkout via <code>-e .</code>. Then substitute <code>python server.py</code> for <code>uv run seleniumbase-mcp</code> everywhere below, and use absolute <code>venv/bin/python</code> + script path in your MCP client config instead of the path-free options.</p>
 <p>Without <code>uv</code>, you can directly run the <code>seleniumbase-mcp</code> command to start the server after <code>pip</code>-installing <code>seleniumbase</code>.</p>
@@ -3737,9 +3807,36 @@ uv<span class="w"> </span>sync
 <div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>mcp<span class="w"> </span>dev<span class="w"> </span>server.py
 </code></pre></div>
 <p>That opens the MCP Inspector, where you can test commands ("Tools"). Use Ctrl+C to exit the MCP Inspector from the terminal. The next step is wiring it into a client harness.</p>
-<h2 id="3-connect-it-to-claude-desktop">3. Connect it to Claude Desktop<a class="headerlink" href="#3-connect-it-to-claude-desktop" title="Permanent link">&para;</a></h2>
+<h2 id="3-launching-with-uvx">3. Launching with <code>uvx</code><a class="headerlink" href="#3-launching-with-uvx" title="Permanent link">&para;</a></h2>
+<p>You can run the MCP server directly in an isolated ephemeral environment without installing anything globally:</p>
+<div class="highlight"><pre><span></span><code>uvx<span class="w"> </span>seleniumbase
+</code></pre></div>
+<p>When launched via <code>uvx</code> (or <code>uv run</code>), the <code>seleniumbase</code> console script automatically detects the <code>uv</code> environment (<code>"UV" in os.environ</code>), installs <code>mcp</code> on the fly if it isn't already present in the ephemeral environment, and starts the stdio MCP server (<code>mcp_servers/server.py</code>).</p>
+<p>If you want to include the <code>[mcp]</code> extra explicitly up front (recommended for offline or pre-cached environments):</p>
+<div class="highlight"><pre><span></span><code>uvx<span class="w"> </span>--from<span class="w"> </span><span class="s2">"seleniumbase[mcp]"</span><span class="w"> </span>seleniumbase-mcp
+</code></pre></div>
+<p><em>(You can also run <code>uvx --from "seleniumbase[mcp]" seleniumbase</code> to invoke the seleniumbase entry point with the [mcp] extra pre-installed.)</em></p>
+<p><strong>Testing with the MCP Inspector via <code>uvx</code>:</strong></p>
+<div class="highlight"><pre><span></span><code>npx<span class="w"> </span>@modelcontextprotocol/inspector<span class="w"> </span>uvx<span class="w"> </span>--from<span class="w"> </span><span class="s2">"seleniumbase[mcp]"</span><span class="w"> </span>seleniumbase-mcp
+</code></pre></div>
+<p><strong>Working from a local <code>git clone</code> (from the repo root):</strong></p>
+<div class="highlight"><pre><span></span><code>uvx<span class="w"> </span>--from<span class="w"> </span><span class="s2">".[mcp]"</span><span class="w"> </span>seleniumbase
+</code></pre></div>
+<p><em>(Pass <code>--reinstall-package seleniumbase</code> or run <code>uv cache clean seleniumbase</code> if you've made local code changes and want to ensure <code>uvx</code> doesn't reuse a cached wheel.)</em></p>
+<p><strong>Using <code>uvx</code> in an MCP client config (e.g., <code>claude_desktop_config.json</code> or <code>.mcp.json</code>):</strong></p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"seleniumbase-mcp"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"command"</span><span class="p">:</span><span class="w"> </span><span class="s2">"uvx"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"args"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"--from"</span><span class="p">,</span><span class="w"> </span><span class="s2">"seleniumbase[mcp]"</span><span class="p">,</span><span class="w"> </span><span class="s2">"seleniumbase-mcp"</span><span class="p">]</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<h2 id="4-connect-it-to-claude-desktop">4. Connect it to Claude Desktop<a class="headerlink" href="#4-connect-it-to-claude-desktop" title="Permanent link">&para;</a></h2>
 <p>Claude Desktop doesn't run from a "project" directory the way Claude Code does, so a bare <code>uv run seleniumbase-mcp</code> isn't guaranteed to find this folder. There are two ways to create a stable configuration:</p>
 <p><strong>Option A — global install (recommended, zero paths anywhere):</strong></p>
+<p>If you already installed <code>seleniumbase[mcp]</code> globally via <code>pip</code> in Step 1, <code>seleniumbase-mcp</code> is already on your <code>PATH</code> and you can skip the <code>uv tool install</code> step below. Otherwise, from inside <code>mcp_servers/</code>:</p>
 <div class="highlight"><pre><span></span><code>uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </span>.<span class="w">    </span><span class="c1"># from inside this folder, installs the command globally</span>
 </code></pre></div>
 <p>This puts <code>seleniumbase-mcp</code> on your <code>PATH</code> permanently (run <code>uv tool ensurepath</code> once if it warns that its bin directory isn't on <code>PATH</code> yet). Then <code>claude_desktop_config.json</code> can be just:</p>
@@ -3749,7 +3846,7 @@ uv<span class="w"> </span>sync
 <span class="w">  </span><span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
-<p>Note that this bakes in the location of the SeleniumBase checkout at install time (since <code>seleniumbase</code> resolves to <code>../</code> via the editable path source). If you move or delete this clone, re-run <code>uv tool install .</code> from its new location.</p>
+<p>Note that <code>uv tool install .</code> bakes in the location of the SeleniumBase checkout at install time (since <code>seleniumbase</code> resolves to <code>../</code> via the editable path source). If you move or delete this clone, re-run <code>uv tool install .</code> from its new location.</p>
 <p><strong>Option B — point <code>uv</code> at this folder directly (one absolute path, but no venv/interpreter path to track down, and no separate install step):</strong></p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
 <span class="w">  </span><span class="nt">"mcpServers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
@@ -3792,7 +3889,7 @@ uv<span class="w"> </span>sync
 <li><code>save_page</code></li>
 <li><code>run_javascript</code></li>
 </ul>
-<h2 id="4-connect-it-to-claude-code">4. Connect it to Claude Code<a class="headerlink" href="#4-connect-it-to-claude-code" title="Permanent link">&para;</a></h2>
+<h2 id="5-connect-it-to-claude-code">5. Connect it to Claude Code<a class="headerlink" href="#5-connect-it-to-claude-code" title="Permanent link">&para;</a></h2>
 <p>This folder's <code>.mcp.json</code> is checked in and ready to use as-is.
 No path editing is required because <code>seleniumbase-mcp</code> resolves this project from <code>pyproject.toml</code> in the current directory:</p>
 <div class="highlight"><pre><span></span><code><span class="p">{</span>
@@ -3920,15 +4017,10 @@ No path editing is required because <code>seleniumbase-mcp</code> resolves this 
 
 
 
-  
-  
-
 
 
   
 
-
-  
 
 
 
