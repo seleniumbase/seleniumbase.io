@@ -1263,34 +1263,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../seleniumbase/utilities/selenium_grid/ReadMe/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    🌐 Selenium Grid
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../examples/visual_testing/ReadMe/" class="md-nav__link">
         
   
@@ -3472,19 +3444,18 @@ seleniumbase<span class="w"> </span>get<span class="w"> </span>edgedriver
 <p>After running the commands above, web drivers will get downloaded into the <code>seleniumbase/drivers/</code> folder. SeleniumBase uses those drivers during tests. (The drivers don't come with SeleniumBase by default.)</p>
 <p>If the necessary driver is not found in this location while running tests, SeleniumBase will instead look for the driver on the System PATH. If the necessary driver is not on the System PATH either, SeleniumBase will automatically attempt to download the required driver.</p>
 <p>🎛️ You can also download specific versions of drivers. Examples:</p>
-<div class="highlight"><pre><span></span><code>sbase<span class="w"> </span>get<span class="w"> </span>chromedriver<span class="w"> </span><span class="m">114</span>
-sbase<span class="w"> </span>get<span class="w"> </span>chromedriver<span class="w"> </span><span class="m">114</span>.0.5735.90
+<div class="highlight"><pre><span></span><code>sbase<span class="w"> </span>get<span class="w"> </span>chromedriver<span class="w"> </span><span class="m">156</span>
+sbase<span class="w"> </span>get<span class="w"> </span>chromedriver<span class="w"> </span><span class="m">156</span>.0.8078.80
 sbase<span class="w"> </span>get<span class="w"> </span>chromedriver<span class="w"> </span>stable
 sbase<span class="w"> </span>get<span class="w"> </span>chromedriver<span class="w"> </span>beta
 sbase<span class="w"> </span>get<span class="w"> </span>chromedriver<span class="w"> </span>dev
 sbase<span class="w"> </span>get<span class="w"> </span>chromedriver<span class="w"> </span>canary
 sbase<span class="w"> </span>get<span class="w"> </span>chromedriver<span class="w"> </span>previous<span class="w">  </span><span class="c1"># One major version before the stable version</span>
 sbase<span class="w"> </span>get<span class="w"> </span>chromedriver<span class="w"> </span>mlatest<span class="w">  </span><span class="c1"># Milestone latest version for detected browser</span>
-sbase<span class="w"> </span>get<span class="w"> </span>edgedriver<span class="w"> </span><span class="m">115</span>.0.1901.183
 </code></pre></div>
 <p>(NOTE: <code>sbase</code> is a shortcut for <code>seleniumbase</code>)</p>
 <hr />
-<p>If you plan on using the <a href="../../seleniumbase/utilities/selenium_grid/ReadMe/">Selenium Grid integration</a> (which allows for <code>remote</code> webdriver), you'll need to put the drivers on your System PATH. On macOS and Linux, <code>/usr/local/bin</code> is a good PATH spot. On Windows, you may need to set the System PATH under Environment Variables to include the location where you placed the driver files. As a shortcut, you could place the driver files into your Python <code>Scripts/</code> folder in the location where you have Python installed, which should already be on your System PATH.</p>
+<p>If you plan on using the Selenium Grid (which allows for <code>remote</code> webdriver), you'll need to put the drivers on your System PATH. On macOS and Linux, <code>/usr/local/bin</code> is a good PATH spot. On Windows, you may need to set the System PATH under Environment Variables to include the location where you placed the driver files. As a shortcut, you could place the driver files into your Python <code>Scripts/</code> folder in the location where you have Python installed, which should already be on your System PATH.</p>
 <p>Here's where you can go to manually get web drivers from the source:</p>
 <ul>
 <li>
@@ -3518,8 +3489,8 @@ unzip<span class="w"> </span>chromedriver_linux64.zip
 mv<span class="w"> </span>chromedriver<span class="w"> </span>/usr/local/bin/
 chmod<span class="w"> </span>+x<span class="w"> </span>/usr/local/bin/chromedriver
 </code></pre></div>
-<div class="highlight"><pre><span></span><code>wget<span class="w"> </span>https://github.com/mozilla/geckodriver/releases/download/v0.35.0/geckodriver-v0.35.0-linux64.tar.gz
-tar<span class="w"> </span>xvfz<span class="w"> </span>geckodriver-v0.35.0-linux64.tar.gz
+<div class="highlight"><pre><span></span><code>wget<span class="w"> </span>https://github.com/mozilla/geckodriver/releases/download/v0.37.1/geckodriver-v0.37.1-linux64.tar.gz
+tar<span class="w"> </span>xvfz<span class="w"> </span>geckodriver-v0.37.1-linux64.tar.gz
 mv<span class="w"> </span>geckodriver<span class="w"> </span>/usr/local/bin/
 chmod<span class="w"> </span>+x<span class="w"> </span>/usr/local/bin/geckodriver
 </code></pre></div>

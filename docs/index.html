@@ -1269,34 +1269,6 @@
   
   
     <li class="md-nav__item">
-      <a href="seleniumbase/utilities/selenium_grid/ReadMe/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    🌐 Selenium Grid
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="examples/visual_testing/ReadMe/" class="md-nav__link">
         
   
@@ -3838,7 +3810,6 @@ pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </s
 │<span class="w">    </span>mkchart<span class="w">          </span><span class="o">[</span>FILE.py<span class="o">]</span><span class="w"> </span><span class="o">[</span>LANG<span class="o">]</span><span class="w">             </span>│
 │<span class="w">    </span>print<span class="w">            </span><span class="o">[</span>FILE<span class="o">]</span><span class="w"> </span><span class="o">[</span>OPTIONS<span class="o">]</span><span class="w">             </span>│
 │<span class="w">    </span>translate<span class="w">        </span><span class="o">[</span>SB_FILE.py<span class="o">]</span><span class="w"> </span><span class="o">[</span>LANG<span class="o">]</span><span class="w"> </span><span class="o">[</span>ACTION<span class="o">]</span><span class="w"> </span>│
-│<span class="w">    </span>convert<span class="w">          </span><span class="o">[</span>WEBDRIVER_UNITTEST_FILE.py<span class="o">]</span><span class="w"> </span>│
 │<span class="w">    </span>extract-objects<span class="w">  </span><span class="o">[</span>SB_FILE.py<span class="o">]</span><span class="w">                 </span>│
 │<span class="w">    </span>inject-objects<span class="w">   </span><span class="o">[</span>SB_FILE.py<span class="o">]</span><span class="w"> </span><span class="o">[</span>OPTIONS<span class="o">]</span><span class="w">       </span>│
 │<span class="w">    </span>objectify<span class="w">        </span><span class="o">[</span>SB_FILE.py<span class="o">]</span><span class="w"> </span><span class="o">[</span>OPTIONS<span class="o">]</span><span class="w">       </span>│
@@ -3846,9 +3817,6 @@ pip<span class="w"> </span>install<span class="w"> </span>-e<span class="w"> </s
 │<span class="w">    </span>encrypt<span class="w">          </span><span class="o">(</span>obfuscate<span class="w"> </span>a<span class="w"> </span>password<span class="o">)</span><span class="w">       </span>│
 │<span class="w">    </span>decrypt<span class="w">          </span><span class="o">(</span>unobfuscate<span class="w"> </span>a<span class="w"> </span>password<span class="o">)</span><span class="w">     </span>│
 │<span class="w">    </span>proxy<span class="w">            </span><span class="o">(</span>Start<span class="w"> </span>a<span class="w"> </span>basic<span class="w"> </span>proxy<span class="w"> </span>server<span class="o">)</span><span class="w"> </span>│
-│<span class="w">    </span>download<span class="w"> </span>server<span class="w">  </span><span class="o">(</span>Get<span class="w"> </span>Selenium<span class="w"> </span>Grid<span class="w"> </span>JAR<span class="w"> </span>file<span class="o">)</span><span class="w"> </span>│
-│<span class="w">    </span>grid-hub<span class="w">         </span><span class="o">[</span>start<span class="p">|</span>stop<span class="o">]</span><span class="w"> </span><span class="o">[</span>OPTIONS<span class="o">]</span><span class="w">       </span>│
-│<span class="w">    </span>grid-node<span class="w">        </span><span class="o">[</span>start<span class="p">|</span>stop<span class="o">]</span><span class="w"> </span>--hub<span class="o">=[</span>HOST/IP<span class="o">]</span><span class="w"> </span>│
 │<span class="w">                                                  </span>│
 │<span class="w"> </span>*<span class="w">  </span><span class="nv">EXAMPLE</span><span class="w"> </span><span class="o">=</span>&gt;<span class="w"> </span><span class="s2">"sbase recorder --cdp"</span><span class="w">             </span>│
 │<span class="w"> </span>*<span class="w">  </span>For<span class="w"> </span><span class="nb">command</span><span class="w"> </span><span class="nv">info</span><span class="w"> </span><span class="o">=</span>&gt;<span class="w"> </span><span class="s2">"sbase help [COMMAND]"</span><span class="w">    </span>│
@@ -4355,11 +4323,8 @@ pytest<span class="w"> </span>proxy_test.py<span class="w"> </span>--proxy<span 
 
 <ul>
 <li>You can set up a <a href="https://jenkins.io/" target="_blank" rel="noopener">Jenkins</a> build server for running tests at regular intervals. For a real-world Jenkins example of headless browser automation in action, check out the <a href="integrations/azure/jenkins/ReadMe/">SeleniumBase Jenkins example on Azure</a> or the <a href="integrations/google_cloud/ReadMe/">SeleniumBase Jenkins example on Google Cloud</a>.</li>
-
-<li>You can use <a href="https://selenium.dev/documentation/en/grid/" target="_blank" rel="noopener">the Selenium Grid</a> to scale your testing by distributing tests on several machines with parallel execution. To do this, check out the <a href="https://github.com/seleniumbase/SeleniumBase/tree/master/seleniumbase/utilities/selenium_grid">SeleniumBase selenium_grid folder</a>, which should have everything you need, including the <a href="seleniumbase/utilities/selenium_grid/ReadMe/">Selenium Grid ReadMe</a> to help you get started.</li>
-
+<li>You can use <a href="https://selenium.dev/documentation/en/grid/" target="_blank" rel="noopener">the Selenium Grid</a> to scale your testing by distributing tests on several machines with parallel execution.<br />E.g. <code>pytest -n4 --protocol=https --server=IP_ADDRESS --port=PORT</code></li>
 <li>If you're using the <a href="help_docs/mysql_installation/">SeleniumBase MySQL feature</a> to save results from tests running on a server machine, you can install <a href="https://dev.mysql.com/downloads/tools/workbench/">MySQL Workbench</a> to help you read & write from your DB more easily.</li>
-
 <li>If you're using AWS, you can set up an <a href="https://aws.amazon.com/s3/" target="_blank" rel="noopener">Amazon S3</a> account for saving log files and screenshots from your tests. To activate this feature, modify <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/seleniumbase/config/settings.py">settings.py</a> with connection details in the S3 section, and add <code translate="no">--with-s3-logging</code> on the command-line when running your tests.</li>
 </ul>
 

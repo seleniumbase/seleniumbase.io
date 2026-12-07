@@ -1271,34 +1271,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../utilities/selenium_grid/ReadMe/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    🌐 Selenium Grid
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../../examples/visual_testing/ReadMe/" class="md-nav__link">
         
   
@@ -3461,7 +3433,7 @@
 
 <h2><a href="https://github.com/seleniumbase/SeleniumBase/"><img src="https://seleniumbase.github.io/img/logo6.png" title="SeleniumBase" width="32"></a> Console Scripts 💻</h2>
 
-<p>🌟 SeleniumBase console scripts can do many things, such as downloading web drivers, creating test directories with config files, activating the SeleniumBase Recorder, launching the SeleniumBase Commander, translating tests into other languages, running a Selenium Grid, and more.</p>
+<p>🌟 SeleniumBase console scripts can do many things, such as downloading web drivers, creating test directories with config files, activating the SeleniumBase Recorder, launching the SeleniumBase Commander, translating tests into other languages, and more.</p>
 <ul>
 <li>
 <p>Usage: <code>seleniumbase [COMMAND] [PARAMETERS]</code></p>
@@ -3491,7 +3463,6 @@
 <span class="w">      </span>mkchart<span class="w">          </span><span class="o">[</span>FILE.py<span class="o">]</span><span class="w"> </span><span class="o">[</span>LANG<span class="o">]</span>
 <span class="w">      </span>print<span class="w">            </span><span class="o">[</span>FILE<span class="o">]</span><span class="w"> </span><span class="o">[</span>OPTIONS<span class="o">]</span>
 <span class="w">      </span>translate<span class="w">        </span><span class="o">[</span>SB_FILE.py<span class="o">]</span><span class="w"> </span><span class="o">[</span>LANG<span class="o">]</span><span class="w"> </span><span class="o">[</span>ACTION<span class="o">]</span>
-<span class="w">      </span>convert<span class="w">          </span><span class="o">[</span>WEBDRIVER_UNITTEST_FILE.py<span class="o">]</span>
 <span class="w">      </span>extract-objects<span class="w">  </span><span class="o">[</span>SB_FILE.py<span class="o">]</span>
 <span class="w">      </span>inject-objects<span class="w">   </span><span class="o">[</span>SB_FILE.py<span class="o">]</span><span class="w"> </span><span class="o">[</span>OPTIONS<span class="o">]</span>
 <span class="w">      </span>objectify<span class="w">        </span><span class="o">[</span>SB_FILE.py<span class="o">]</span><span class="w"> </span><span class="o">[</span>OPTIONS<span class="o">]</span>
@@ -3499,9 +3470,6 @@
 <span class="w">      </span>encrypt<span class="w">          </span><span class="o">(</span>obfuscate<span class="w"> </span>a<span class="w"> </span>password<span class="o">)</span>
 <span class="w">      </span>decrypt<span class="w">          </span><span class="o">(</span>unobfuscate<span class="w"> </span>a<span class="w"> </span>password<span class="o">)</span>
 <span class="w">      </span>proxy<span class="w">            </span><span class="o">(</span>Start<span class="w"> </span>a<span class="w"> </span>basic<span class="w"> </span>proxy<span class="w"> </span>server<span class="o">)</span>
-<span class="w">      </span>download<span class="w"> </span>server<span class="w">  </span><span class="o">(</span>Get<span class="w"> </span>Selenium<span class="w"> </span>Grid<span class="w"> </span>JAR<span class="w"> </span>file<span class="o">)</span>
-<span class="w">      </span>grid-hub<span class="w">         </span><span class="o">[</span>start<span class="p">|</span>stop<span class="o">]</span><span class="w"> </span><span class="o">[</span>OPTIONS<span class="o">]</span>
-<span class="w">      </span>grid-node<span class="w">        </span><span class="o">[</span>start<span class="p">|</span>stop<span class="o">]</span><span class="w"> </span>--hub<span class="o">=[</span>HOST/IP<span class="o">]</span>
 <span class="w"> </span>*<span class="w"> </span><span class="o">(</span>EXAMPLE:<span class="w"> </span><span class="s2">"sbase recorder --cdp"</span><span class="o">)</span><span class="w"> </span>*
 
 <span class="w">    </span>Type<span class="w"> </span><span class="s2">"sbase help [COMMAND]"</span><span class="w"> </span><span class="k">for</span><span class="w"> </span>specific<span class="w"> </span><span class="nb">command</span><span class="w"> </span>info.
@@ -4079,20 +4047,6 @@ have been replaced with variable names defined in
 <code>seleniumbase inject-objects ...</code> when run against a
 seleniumbase Python file. Objects will get replaced by
 selectors stored in the "page_objects.py" file.</p>
-<h3><code>convert</code></h3>
-
-<ul>
-<li>Usage:</li>
-</ul>
-<div class="highlight"><pre><span></span><code>sbase<span class="w"> </span>convert<span class="w"> </span><span class="o">[</span>WEBDRIVER_UNITTEST_FILE.py<span class="o">]</span>
-</code></pre></div>
-<ul>
-<li>Output:</li>
-</ul>
-<p>Converts a Selenium IDE exported WebDriver unittest
-file into a SeleniumBase file. Adds <code>_SB</code> to the
-new filename while keeping the original file intact.
-Works on both Selenium IDE &amp; Katalon Recorder scripts.</p>
 <h3><code>encrypt</code> / <code>obfuscate</code></h3>
 
 <ul>
@@ -4134,58 +4088,6 @@ Works on both Selenium IDE &amp; Katalon Recorder scripts.</p>
 </ul>
 <p>Launch a basic proxy server on the current machine.
 (Uses <code>127.0.0.1:8899</code> as the default address.)</p>
-<h3><code>download</code></h3>
-
-<ul>
-<li>Usage:</li>
-</ul>
-<div class="highlight"><pre><span></span><code>sbase<span class="w"> </span>download<span class="w"> </span>server
-</code></pre></div>
-<ul>
-<li>Output:</li>
-</ul>
-<p>Downloads the Selenium Server JAR file for Grid usage.
-(That JAR file is required when using a Selenium Grid)</p>
-<h3><code>grid-hub</code></h3>
-
-<ul>
-<li>Usage:</li>
-</ul>
-<div class="highlight"><pre><span></span><code>sbase<span class="w"> </span>grid-hub<span class="w"> </span><span class="o">[</span>start<span class="p">|</span>stop<span class="p">|</span>restart<span class="o">]</span><span class="w"> </span><span class="o">[</span>OPTIONS<span class="o">]</span>
-</code></pre></div>
-<ul>
-<li>Options:</li>
-</ul>
-<div class="highlight"><pre><span></span><code>-v<span class="w"> </span>/<span class="w"> </span>--verbose<span class="w">  </span><span class="o">(</span>Increases<span class="w"> </span>verbosity<span class="w"> </span>of<span class="w"> </span>logging<span class="w"> </span>output.<span class="o">)</span>
---timeout<span class="o">=</span>TIMEOUT<span class="w">  </span><span class="o">(</span>Close<span class="w"> </span>idle<span class="w"> </span>browser<span class="w"> </span>windows<span class="w"> </span>after<span class="w"> </span>TIMEOUT<span class="w"> </span>seconds.<span class="o">)</span>
-</code></pre></div>
-<ul>
-<li>Output:</li>
-</ul>
-<p>Controls the Selenium Grid Hub server, which allows
-for running tests on multiple machines in parallel
-to speed up test runs and reduce the total time
-of test suite execution.
-You can start, restart, or stop the Grid Hub server.</p>
-<h3><code>grid-node</code></h3>
-
-<ul>
-<li>Usage:</li>
-</ul>
-<div class="highlight"><pre><span></span><code>sbase<span class="w"> </span>grid-node<span class="w"> </span><span class="o">[</span>start<span class="p">|</span>stop<span class="p">|</span>restart<span class="o">]</span><span class="w"> </span><span class="o">[</span>OPTIONS<span class="o">]</span>
-</code></pre></div>
-<ul>
-<li>Options:</li>
-</ul>
-<div class="highlight"><pre><span></span><code>--hub<span class="o">=</span>HUB_IP<span class="w"> </span><span class="o">(</span>Grid<span class="w"> </span>Hub<span class="w"> </span>IP<span class="w"> </span>Address.<span class="w"> </span>Default:<span class="w"> </span><span class="sb">`</span><span class="m">127</span>.0.0.1<span class="sb">`</span><span class="o">)</span>
--v<span class="w"> </span>/<span class="w"> </span>--verbose<span class="w">  </span><span class="o">(</span>Increases<span class="w"> </span>verbosity<span class="w"> </span>of<span class="w"> </span>logging<span class="w"> </span>output.<span class="o">)</span>
-</code></pre></div>
-<ul>
-<li>Output:</li>
-</ul>
-<p>Controls the Selenium Grid node, which serves as a
-worker machine for your Selenium Grid Hub server.
-You can start, restart, or stop the Grid node.</p>
 <hr />
 <p><a href="../../README/"><img src="https://seleniumbase.github.io/cdn/img/super_logo_sb.png" title="SeleniumBase" width="290"></a></p>
 
