@@ -3857,13 +3857,16 @@ Here's the command-line option to add to tests: (See <a href="https://github.com
 <hr />
 <h3><img src="https://seleniumbase.github.io/img/green_logo.png" title="SeleniumBase" width="32" /> Running tests on a remote Selenium Grid:</h3>
 
-<p>🌐 SeleniumBase lets you run tests on remote Selenium Grids such as <a href="https://www.browserstack.com/automate#">BrowserStack</a>'s Selenium Grid, <a href="https://saucelabs.com/products/platform-configurator">Sauce Labs</a>'s Selenium Grid, other Grids, and even your own Grid:</p>
+<p>🌐 SeleniumBase lets you run tests on remote Selenium Grids such as <a href="https://www.browserstack.com/automate#">BrowserStack</a>'s Selenium Grid, <a href="https://saucelabs.com/products/platform-configurator">Sauce Labs</a>'s Selenium Grid, <a href="https://testingbot.com/support/web-automate/selenium/python/seleniumbase#run">Testing Bot</a>'s Selenium Grid, other Grids, and even your own Grid:</p>
 <p>🌐 For setting browser desired capabilities while running Selenium remotely, see the ReadMe located here: https://github.com/seleniumbase/SeleniumBase/tree/master/examples/capabilities</p>
 <p>Here's how to connect to a BrowserStack Selenium Grid server for running tests:</p>
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>test_demo_site.py<span class="w"> </span>--server<span class="o">=</span>USERNAME:KEY@hub.browserstack.com<span class="w"> </span>--port<span class="o">=</span><span class="m">80</span>
+<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>test_demo_site.py<span class="w"> </span>--server<span class="o">=</span>USERNAME:KEY@hub.browserstack.com<span class="w"> </span>--port<span class="o">=</span><span class="m">443</span><span class="w"> </span>--protocol<span class="o">=</span>https
 </code></pre></div>
 <p>Here's how to connect to a Sauce Labs Selenium Grid server for running tests:</p>
 <div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>test_demo_site.py<span class="w"> </span>--server<span class="o">=</span>USERNAME:KEY@ondemand.us-east-1.saucelabs.com<span class="w"> </span>--port<span class="o">=</span><span class="m">443</span><span class="w"> </span>--protocol<span class="o">=</span>https
+</code></pre></div>
+<p>Here's how to connect to a Testing Bot Selenium Grid server for running tests:</p>
+<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>test_demo_site.py<span class="w"> </span>--server<span class="o">=</span>KEY:SECRET@hub.testingbot.com<span class="w"> </span>--port<span class="o">=</span><span class="m">443</span><span class="w"> </span>--protocol<span class="o">=</span>https
 </code></pre></div>
 <p>🌐 Or you can create your own Selenium Grid for test distribution.</p>
 <p>🌐 To use a server on the <code>https</code> protocol, add <code>--protocol=https</code>: (<em>Now automatic if the port is 443.</em>)</p>

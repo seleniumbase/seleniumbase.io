@@ -3437,11 +3437,13 @@
 
 <p>You can specify browser capabilities when running SeleniumBase tests on a remote Selenium Grid server (such as <a href="https://www.browserstack.com/automate/capabilities" target="_blank">BrowserStack</a> or <a href="https://saucelabs.com/products/platform-configurator" target="_blank">Sauce Labs</a>).</p>
 <p>Sample run commands may look like this when run from the <a href="https://github.com/seleniumbase/SeleniumBase/tree/master/examples">SeleniumBase/examples/</a> folder: (The browser is now specified in the capabilities file.)</p>
-<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>test_demo_site.py<span class="w"> </span>--browser<span class="o">=</span>remote<span class="w"> </span>--server<span class="o">=</span>USERNAME:KEY@hub.browserstack.com<span class="w"> </span>--port<span class="o">=</span><span class="m">80</span><span class="w"> </span>--cap_file<span class="o">=</span>capabilities/sample_cap_file_BS.py
+<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>test_demo_site.py<span class="w"> </span>--browser<span class="o">=</span>remote<span class="w"> </span>--server<span class="o">=</span>USERNAME:KEY@hub.browserstack.com<span class="w"> </span>--port<span class="o">=</span><span class="m">443</span><span class="w"> </span>--protocol<span class="o">=</span>https<span class="w"> </span>--cap_file<span class="o">=</span>capabilities/sample_cap_file_BS.py
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>test_demo_site.py<span class="w"> </span>--browser<span class="o">=</span>remote<span class="w"> </span>--server<span class="o">=</span>USERNAME:KEY@ondemand.us-east-1.saucelabs.com<span class="w"> </span>--port<span class="o">=</span><span class="m">443</span><span class="w"> </span>--protocol<span class="o">=</span>https<span class="w"> </span>--cap_file<span class="o">=</span>capabilities/sample_cap_file_SL.py
 </code></pre></div>
-<p>(Parameters: <code>--browser=remote</code>, <code>--server=SERVER</code>, <code>--port=PORT</code>, and <code>--cap_file=CAP_FILE.py</code>)</p>
+<div class="highlight"><pre><span></span><code>pytest<span class="w"> </span>test_demo_site.py<span class="w"> </span>--server<span class="o">=</span>KEY:SECRET@hub.testingbot.com<span class="w"> </span>--port<span class="o">=</span><span class="m">443</span><span class="w"> </span>--protocol<span class="o">=</span>https<span class="w"> </span>--cap_file<span class="o">=</span>capabilities/sample_cap_file_TB.py
+</code></pre></div>
+<p>(Parameters: <code>--browser=remote</code>, <code>--server=SERVER</code>, <code>--port=PORT</code>, <code>--protocol=PROTOCOL</code>, and <code>--cap_file=CAP_FILE.py</code>)</p>
 <p>Here's an example desired capabilities file for BrowserStack using the newer SDK format in a <code>.yml</code> / <code>.yaml</code> file:</p>
 <div class="highlight"><pre><span></span><code><span class="nt">platforms</span><span class="p">:</span>
 <span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">browserName</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">safari</span>
@@ -3472,6 +3474,16 @@
     <span class="s2">"browserVersion"</span><span class="p">:</span> <span class="s2">"latest"</span><span class="p">,</span>
     <span class="s2">"platformName"</span><span class="p">:</span> <span class="s2">"macOS 10.14"</span><span class="p">,</span>
     <span class="s2">"sauce:options"</span><span class="p">:</span> <span class="p">{},</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Here's an example desired capabilities file for Testing Bot:</p>
+<div class="highlight"><pre><span></span><code><span class="n">capabilities</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"browserName"</span><span class="p">:</span> <span class="s2">"chrome"</span><span class="p">,</span>
+    <span class="s2">"browserVersion"</span><span class="p">:</span> <span class="s2">"latest"</span><span class="p">,</span>
+    <span class="s2">"platformName"</span><span class="p">:</span> <span class="s2">"WIN11"</span><span class="p">,</span>
+    <span class="s2">"tb:options"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"name"</span><span class="p">:</span> <span class="s2">"SeleniumBase Test"</span>
+    <span class="p">}</span>
 <span class="p">}</span>
 </code></pre></div>
 <p>(Note that the browser is now being specified in the capabilities file, rather than with <code>--BROWSER</code> when using a <strong>remote</strong> Selenium Grid. If using a <strong>local</strong> Selenium Grid, specify the browser, eg: <code>--firefox</code>.)</p>
