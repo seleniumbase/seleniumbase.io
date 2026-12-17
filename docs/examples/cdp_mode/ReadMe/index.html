@@ -3687,7 +3687,7 @@
 <hr />
 <h3 id="cdp-mode-on-youtube">🎞️ <b translate="no">CDP Mode</b> on YouTube<a class="headerlink" href="#cdp-mode-on-youtube" title="Permanent link">&para;</a></h3>
 <div style="text-align: left;"><iframe width="390" height="220" loading="lazy" data-origwidth="1200" data-origheight="675" src="https://www.youtube.com/embed/R9HNsnbYh8o?enablejsapi=1&amp;origin=https://seleniumbase.io&amp;autoplay=0&amp;cc_load_policy=0&amp;cc_lang_pref=&amp;iv_load_policy=1&amp;loop=0&amp;modestbranding=1&amp;rel=0&amp;fs=1&amp;playsinline=0&amp;autohide=2&amp;theme=dark&amp;color=red&amp;controls=1&amp;" class="__youtube_prefs__ no-lazyload" title="YouTube player" allow="autoplay; encrypted-media" allowfullscreen="" data-no-lazy="1"></iframe></div>
-<p>(<b><a href="https://www.youtube.com/watch?v=R9HNsnbYh8o" target="_blank" rel="noopener">Watch "Undetectable Automation: 5th Edition" on YouTube! ▶️</a></b>)</p>
+<p>(<b><a href="https://www.youtube.com/watch?v=R9HNsnbYh8o" target="_blank" rel="noopener">"Undetectable Automation: 5th Edition" on YouTube ▶️</a></b>)</p>
 
 <hr />
 <p>ℹ️ Note the differences between <b>UC Mode</b> and <b>CDP Mode</b>:</p>
@@ -3764,15 +3764,20 @@
 <p>📝 Here's  <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/examples/cdp_mode/raw_planetmc.py">SeleniumBase/examples/cdp_mode/raw_planetmc.py</a>:</p>
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">seleniumbase</span><span class="w"> </span><span class="kn">import</span> <span class="n">SB</span>
 
-<span class="k">with</span> <span class="n">SB</span><span class="p">(</span><span class="n">uc</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">test</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">guest</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="k">as</span> <span class="n">sb</span><span class="p">:</span>
+<span class="k">with</span> <span class="n">SB</span><span class="p">(</span><span class="n">uc</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">test</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">incognito</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="k">as</span> <span class="n">sb</span><span class="p">:</span>
     <span class="n">sb</span><span class="o">.</span><span class="n">activate_cdp_mode</span><span class="p">()</span>
-    <span class="n">sb</span><span class="o">.</span><span class="n">goto</span><span class="p">(</span><span class="s2">"www.planetminecraft.com/account/sign_in"</span><span class="p">)</span>
-    <span class="n">sb</span><span class="o">.</span><span class="n">solve_captcha</span><span class="p">()</span>
-    <span class="c1"># "LOG IN" is enabled when the CAPTCHA is bypassed</span>
-    <span class="n">sb</span><span class="o">.</span><span class="n">wait_for_element_absent</span><span class="p">(</span><span class="s2">"input[disabled]"</span><span class="p">)</span>
-    <span class="n">sb</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+    <span class="n">sb</span><span class="o">.</span><span class="n">goto</span><span class="p">(</span><span class="s2">"https://www.planetminecraft.com/account"</span><span class="p">)</span>
+    <span class="n">sb</span><span class="o">.</span><span class="n">assert_element</span><span class="p">(</span><span class="s1">'input[name="login"]'</span><span class="p">)</span>
+    <span class="n">sb</span><span class="o">.</span><span class="n">assert_text</span><span class="p">(</span><span class="s2">"Sign in to Planet Minecraft"</span><span class="p">)</span>
+    <span class="n">sb</span><span class="o">.</span><span class="n">type</span><span class="p">(</span><span class="s1">'input[name="email"]'</span><span class="p">,</span> <span class="s2">"test@example.com"</span><span class="p">)</span>
+    <span class="n">sb</span><span class="o">.</span><span class="n">type</span><span class="p">(</span><span class="s1">'input[name="password"]'</span><span class="p">,</span> <span class="s2">"Fake_Password"</span><span class="p">)</span>
+    <span class="n">sb</span><span class="o">.</span><span class="n">click</span><span class="p">(</span><span class="s2">"input#autologin"</span><span class="p">)</span>  <span class="c1"># Unchecks checkbox</span>
+    <span class="k">if</span> <span class="n">sb</span><span class="o">.</span><span class="n">is_element_visible</span><span class="p">(</span><span class="s2">"input[disabled]"</span><span class="p">):</span>
+        <span class="n">sb</span><span class="o">.</span><span class="n">solve_captcha</span><span class="p">()</span>  <span class="c1"># Enables input button</span>
+    <span class="n">sb</span><span class="o">.</span><span class="n">assert_element_absent</span><span class="p">(</span><span class="s2">"input[disabled]"</span><span class="p">)</span>
+    <span class="n">sb</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mf">1.5</span><span class="p">)</span>
 </code></pre></div>
-<p><img src="https://seleniumbase.github.io/other/pmc_captcha_2.png" width="570" style="max-width: 100% !important; height: auto !important;" alt="Cloudflare Turnstile bypassed successfully" /></p>
+<p><img src="https://seleniumbase.github.io/other/pmc_captcha_5.png" width="410" style="max-width: 100% !important; height: auto !important;" alt="Cloudflare Turnstile bypassed successfully" /></p>
 <p>To use a WebDriver-only method from UC Mode when WebDriver is disconnected, call:</p>
 <ul>
 <li><strong><code>sb.reconnect()</code></strong> or <strong><code>sb.connect()</code></strong></li>
