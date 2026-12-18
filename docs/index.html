@@ -3507,21 +3507,21 @@
 <p>✅ <b><code>sb.solve_captcha()</code></b> handles CAPTCHAs that aren't bypassed automatically.<br />(If called when there's no CAPTCHA on the page, then nothing happens / no-op.)</p>
 <p>ℹ️ <code>sb.assert_*</code> methods wait up to 7 seconds for the expected condition.<br />(Raises an exception if the condition isn't met in time.)</p>
 <hr />
-<p>📝 Here's <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/examples/cdp_mode/raw_cdp_apivoid.py">another example</a> of <b><code>sb_cdp</code></b>:<br />(It bypasses a bot-detection challenge)</p>
+<p>📝 Here's <a href="https://github.com/seleniumbase/SeleniumBase/blob/master/examples/cdp_mode/raw_cdp_device_scan.py">another example</a> of <b><code>sb_cdp</code></b>:<br />(It bypasses a bot-detection challenge)</p>
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">seleniumbase</span><span class="w"> </span><span class="kn">import</span> <span class="n">sb_cdp</span>
 
 <span class="n">sb</span> <span class="o">=</span> <span class="n">sb_cdp</span><span class="o">.</span><span class="n">Chrome</span><span class="p">()</span>
-<span class="n">sb</span><span class="o">.</span><span class="n">goto</span><span class="p">(</span><span class="s2">"https://www.apivoid.com/tools/bot-detection-test/"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Risk Score:"</span><span class="p">,</span> <span class="n">sb</span><span class="o">.</span><span class="n">get_numeric_text</span><span class="p">(</span><span class="s2">"#scoreNum"</span><span class="p">))</span>
+<span class="n">sb</span><span class="o">.</span><span class="n">goto</span><span class="p">(</span><span class="s2">"https://deviceandbrowserinfo.com/are_you_a_bot"</span><span class="p">)</span>
+<span class="n">sb</span><span class="o">.</span><span class="n">wait_for_text</span><span class="p">(</span><span class="s2">"You are"</span><span class="p">,</span> <span class="s2">"#resultsBotTest"</span><span class="p">,</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Status:"</span><span class="p">,</span> <span class="n">sb</span><span class="o">.</span><span class="n">get_text</span><span class="p">(</span><span class="s2">"#resultsBotTest"</span><span class="p">))</span>
 <span class="k">if</span> <span class="n">sb</span><span class="o">.</span><span class="n">headed</span><span class="p">:</span>
-    <span class="n">sb</span><span class="o">.</span><span class="n">scroll_into_view</span><span class="p">(</span><span class="s2">"#scoreNum"</span><span class="p">)</span>
     <span class="n">sb</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>  <span class="c1"># Slow down for the live demo</span>
-<span class="n">sb</span><span class="o">.</span><span class="n">save_screenshot</span><span class="p">(</span><span class="s2">"./downloaded_files/apivoid.png"</span><span class="p">)</span>
-<span class="n">sb</span><span class="o">.</span><span class="n">save_as_pdf</span><span class="p">(</span><span class="s2">"./downloaded_files/pdf_apivoid.pdf"</span><span class="p">)</span>
+<span class="n">sb</span><span class="o">.</span><span class="n">save_screenshot</span><span class="p">(</span><span class="s2">"./downloaded_files/device_scan.png"</span><span class="p">)</span>
+<span class="n">sb</span><span class="o">.</span><span class="n">save_as_pdf</span><span class="p">(</span><span class="s2">"./downloaded_files/pdf_device_scan.pdf"</span><span class="p">)</span>
 </code></pre></div>
 <p align="center">
-<img src="https://seleniumbase.github.io/other/apivoid.png" width="520" style="max-width: 100% !important; height: auto !important;" alt="All Sannysoft tests passed successfully" />
-<br /><em>(All APIVoid bot-detection tests passed successfully)</em>
+<img src="https://seleniumbase.github.io/other/device_scan.png" width="520" style="max-width: 100% !important; height: auto !important;" alt='"You are human!" All tests passed successfully.' />
+<br /><em>("You are human!" All tests passed successfully.)</em>
 </p>
 
 <hr />
